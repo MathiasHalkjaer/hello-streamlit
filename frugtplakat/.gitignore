@@ -2,3 +2,4 @@ out/*.html
 hjul/out/*.html
 __pycache__/
 syv/out/*.html
+drejeskive/out/_*

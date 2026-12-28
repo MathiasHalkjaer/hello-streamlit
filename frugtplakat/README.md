@@ -11,3 +11,12 @@ Needs Playwright with Chromium. Font: Figtree (OFL, see fonts/LICENSE).
     pip install shapely && python3 natur.py && node natur.js
 
 Fonts: Familjen Grotesk (OFL).
+
+## Drejeskiven (turning poster), print files
+
+    pip install shapely fonttools brotli uharfbuzz reportlab pypdf pillow
+    python3 drejeskive/build.py
+
+Two 50x70 cm sheets in CMYK (FOGRA39), 3 mm bleed, text as outlines. Sheet 2 exists in a cut-it-yourself
+version and one with a `CutContour` spot colour for die or digital cutting. Files starting with `_` are RGB
+soft proofs. The ICC profile is FOGRA39L from the colord project. Font: Unbounded (OFL).
