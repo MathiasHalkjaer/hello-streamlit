@@ -232,4 +232,4 @@ def drej():
     o+=t('Årets',348,574,21,INK,'U7',anchor='start')+t('frugt',348,598,21,INK,'U7',anchor='start')+t('og bær',348,622,21,INK,'U7',anchor='start')
     save('5-drejeskiven',o)
 for f in(kransen,kredsloeb,skiven,farverne,drej):
-    if len(sys.argv)<2 or f.__name__ in sys.argv[1:]: f();print('ok',f.__name__)
+    if __name__=='__main__' and (len(sys.argv)<2 or f.__name__ in sys.argv[1:]): f();print('ok',f.__name__)
